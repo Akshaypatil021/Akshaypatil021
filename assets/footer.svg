@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Footer - Seal Ink Monograph">
+  <rect x="2" y="2" width="896" height="68" rx="10" fill="#181613" stroke="#352F29" stroke-width="1.2"/>
+  <path d="M12 24 L12 10 L26 10" fill="none" stroke="#DF5E4F" stroke-width="1.8" stroke-linecap="square"/>
+  <path d="M874 62 L888 62 L888 48" fill="none" stroke="#DF5E4F" stroke-width="1.8" stroke-linecap="square"/>
+  <text x="450" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#F3EDE2">Building solutions. Learning continuously. Engineering for scale.</text>
+  <text x="450" y="54" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" letter-spacing="1.6" fill="#8E8579">SEAL INK MONOGRAPH · AKSHAY PATIL · @AKSHAYPATIL021</text>
+</svg>

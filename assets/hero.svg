@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Akshay Patil - Seal Ink Monograph Hero">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1714"/>
+      <stop offset="100%" stop-color="#12100E"/>
+    </linearGradient>
+    <linearGradient id="horizonGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#28231E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#151310" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="horizonGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#322B24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#151310" stop-opacity="0.05"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="336" rx="14"/>
+    </clipPath>
+    <clipPath id="avatarClip">
+      <circle cx="678" cy="126" r="46"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="896" height="336" rx="14" fill="url(#bgGrad)" stroke="#3A322B" stroke-width="1.5"/>
+
+  <!-- Subtle Mountain Horizon Silhouette -->
+  <g clip-path="url(#cardClip)">
+    <path d="M510 232 C565 186, 610 182, 658 214 C702 178, 760 156, 822 192 C852 172, 878 164, 900 176 L900 250 L510 250 Z" fill="url(#horizonGrad)"/>
+    <path d="M590 242 C645 206, 695 212, 745 190 C795 168, 845 196, 900 154 L900 250 L590 250 Z" fill="url(#horizonGrad2)"/>
+    <!-- Subtle Horizontal Hairlines -->
+    <line x1="20" y1="44" x2="880" y2="44" stroke="#2D2722" stroke-width="1"/>
+    <line x1="20" y1="240" x2="880" y2="240" stroke="#2D2722" stroke-width="1"/>
+  </g>
+
+  <!-- Inner Frame Border -->
+  <rect x="10" y="10" width="880" height="320" rx="10" fill="none" stroke="#2B2520" stroke-width="1"/>
+
+  <!-- Vermilion Fretwork Corner Brackets -->
+  <!-- Top Left -->
+  <path d="M12 32 L12 12 L32 12" fill="none" stroke="#DF5E4F" stroke-width="2" stroke-linecap="square"/>
+  <!-- Top Right -->
+  <path d="M868 12 L888 12 L888 32" fill="none" stroke="#DF5E4F" stroke-width="2" stroke-linecap="square"/>
+  <!-- Bottom Left -->
+  <path d="M12 308 L12 328 L32 328" fill="none" stroke="#DF5E4F" stroke-width="2" stroke-linecap="square"/>
+  <!-- Bottom Right -->
+  <path d="M868 328 L888 328 L888 308" fill="none" stroke="#DF5E4F" stroke-width="2" stroke-linecap="square"/>
+
+  <!-- Top Bar Metadata -->
+  <text x="30" y="31" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="1.8" fill="#9A9083">MONOGRAPH SCROLL · @AKSHAYPATIL021</text>
+  <text x="870" y="31" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="0.6" fill="#9A9083">github.com/Akshaypatil021</text>
+
+  <!-- Eyebrow -->
+  <rect x="30" y="68" width="8" height="8" fill="#DF5E4F"/>
+  <text x="46" y="76" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="1.6" fill="#DF5E4F">AKSHAY PATIL · FULL STACK DEVELOPER</text>
+
+  <!-- Main Display Title -->
+  <text x="30" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="bold" letter-spacing="-1" fill="#F3EDE2">akshaypatil021<tspan fill="#DF5E4F">.</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="30" y="172" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#CFC6B8">Building scalable SaaS, backend APIs &amp; AI systems.</text>
+
+  <!-- Stack Summary Line -->
+  <text x="30" y="218" font-family="'Courier New', Courier, monospace" font-size="11.5" letter-spacing="0.8" fill="#9A9083">STACK · React.js · Node.js · TypeScript · Python · AWS</text>
+
+  <!-- Right Emblem: Circular Monogram Seal -->
+  <circle cx="678" cy="126" r="52" fill="#13110F" stroke="#DF5E4F" stroke-width="1.5" stroke-opacity="0.85"/>
+  <circle cx="678" cy="126" r="46" fill="#1C1814" stroke="#4D4238" stroke-width="1"/>
+  <g clip-path="url(#avatarClip)">
+    <path d="M628 158 C648 134, 668 130, 682 146 C696 124, 712 128, 730 156 L730 180 L628 180 Z" fill="#2A241E"/>
+    <circle cx="678" cy="126" r="36" fill="none" stroke="#DF5E4F" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3,4"/>
+  </g>
+  <text x="678" y="136" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" letter-spacing="1" fill="#F3EDE2">AP</text>
+
+  <!-- Vertical Divider -->
+  <line x1="752" y1="80" x2="752" y2="180" stroke="#332C25" stroke-width="1"/>
+
+  <!-- Carved Cinnabar Seal Stamp -->
+  <g transform="translate(778, 86)">
+    <rect x="0" y="0" width="66" height="66" rx="4" fill="#D95346"/>
+    <rect x="5" y="5" width="56" height="56" rx="2" fill="none" stroke="#181411" stroke-width="2.5"/>
+    <!-- Geometric Seal Glyphs ("AK" inspired chop) -->
+    <path d="M16 18 L16 48 M16 33 L32 18 M20 30 L32 48" fill="none" stroke="#181411" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M41 18 L41 48 M41 20 L51 20 L51 32 L41 32" fill="none" stroke="#181411" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+    <text x="33" y="88" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" letter-spacing="2" fill="#9A9083">SEAL · 06</text>
+  </g>
+
+  <!-- Bottom 4-Column Stat Strip -->
+  <!-- Vertical Column Dividers -->
+  <line x1="230" y1="254" x2="230" y2="316" stroke="#2D2722" stroke-width="1"/>
+  <line x1="450" y1="254" x2="450" y2="316" stroke="#2D2722" stroke-width="1"/>
+  <line x1="670" y1="254" x2="670" y2="316" stroke="#2D2722" stroke-width="1"/>
+
+  <!-- Stat 1: Public Repos -->
+  <rect x="30" y="261" width="7" height="7" fill="#DF5E4F"/>
+  <text x="44" y="268" font-family="'Courier New', Courier, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.2" fill="#DF5E4F">PUBLIC REPOS</text>
+  <text x="30" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#F3EDE2">10</text>
+  <text x="30" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#9A9083">TypeScript · Kotlin · Python</text>
+
+  <!-- Stat 2: Total Stars -->
+  <rect x="250" y="261" width="7" height="7" fill="#5EB09E"/>
+  <text x="264" y="268" font-family="'Courier New', Courier, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.2" fill="#5EB09E">TOTAL STARS</text>
+  <text x="250" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#F3EDE2">3</text>
+  <text x="250" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#9A9083">Verified Open Source</text>
+
+  <!-- Stat 3: LeetCode DSA -->
+  <rect x="470" y="261" width="7" height="7" fill="#C89D70"/>
+  <text x="484" y="268" font-family="'Courier New', Courier, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.2" fill="#C89D70">LEETCODE DSA</text>
+  <text x="470" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#F3EDE2">200+</text>
+  <text x="470" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#9A9083">Problems Solved</text>
+
+  <!-- Stat 4: Primary Craft -->
+  <rect x="690" y="261" width="7" height="7" fill="#D7B45B"/>
+  <text x="704" y="268" font-family="'Courier New', Courier, monospace" font-size="10.5" font-weight="bold" letter-spacing="1.2" fill="#D7B45B">MCA · HONORS</text>
+  <text x="690" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#F3EDE2">9.17 CGPA</text>
+  <text x="690" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#9A9083">Full Stack Development</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-label="Featured Projects Folio Grid">
+  <!-- FOLIO I: TenantStack (Vermilion) -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="438" height="192" rx="12" fill="#181613" stroke="#38302A" stroke-width="1.2"/>
+    <path d="M12 0 L426 0" stroke="#DF5E4F" stroke-width="2.5"/>
+    <rect x="12" y="12" width="414" height="168" rx="8" fill="none" stroke="#28231E" stroke-width="1"/>
+    <text x="28" y="42" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#DF5E4F">FOLIO I · TYPESCRIPT · MERN</text>
+    <rect x="394" y="30" width="16" height="16" rx="1.5" fill="none" stroke="#DF5E4F" stroke-width="1.6"/>
+    <rect x="399" y="35" width="6" height="6" fill="#DF5E4F" fill-opacity="0.35"/>
+    <text x="28" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="bold" fill="#F3EDE2">TenantStack</text>
+    <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">Multi-Tenant SaaS infrastructure platform with strict</text>
+    <text x="28" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">data isolation, 15+ REST APIs, JWT/RBAC &amp; telemetry.</text>
+    <line x1="28" y1="146" x2="410" y2="146" stroke="#2C2621" stroke-width="1"/>
+    <text x="28" y="167" font-family="'Courier New', Courier, monospace" font-size="11" fill="#8E8579">TypeScript · React · Node · MongoDB · -40% Overhead</text>
+  </g>
+
+  <!-- FOLIO II: FairHire AI / Ai_Recruitment_Agent (Teal) -->
+  <g transform="translate(460, 2)">
+    <rect x="0" y="0" width="438" height="192" rx="12" fill="#181613" stroke="#38302A" stroke-width="1.2"/>
+    <path d="M12 0 L426 0" stroke="#5EB09E" stroke-width="2.5"/>
+    <rect x="12" y="12" width="414" height="168" rx="8" fill="none" stroke="#28231E" stroke-width="1"/>
+    <text x="28" y="42" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#5EB09E">FOLIO II · PYTHON · AI / NLP</text>
+    <rect x="394" y="30" width="16" height="16" rx="1.5" fill="none" stroke="#5EB09E" stroke-width="1.6"/>
+    <rect x="399" y="35" width="6" height="6" fill="#5EB09E" fill-opacity="0.35"/>
+    <text x="28" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="bold" fill="#F3EDE2">Ai_Recruitment_Agent</text>
+    <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">FairHire AI analyzes resumes using NLP, predicts</text>
+    <text x="28" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">selection (90% precision) &amp; runs Llama 3 via Ollama.</text>
+    <line x1="28" y1="146" x2="410" y2="146" stroke="#2C2621" stroke-width="1"/>
+    <text x="28" y="167" font-family="'Courier New', Courier, monospace" font-size="11" fill="#8E8579">HTML / Python · ★ 2 · Forks 0 · &lt;10s Screening</text>
+  </g>
+
+  <!-- FOLIO III: Personal_Portfolio (Tan/Ochre) -->
+  <g transform="translate(2, 214)">
+    <rect x="0" y="0" width="438" height="192" rx="12" fill="#181613" stroke="#38302A" stroke-width="1.2"/>
+    <path d="M12 0 L426 0" stroke="#C89D70" stroke-width="2.5"/>
+    <rect x="12" y="12" width="414" height="168" rx="8" fill="none" stroke="#28231E" stroke-width="1"/>
+    <text x="28" y="42" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#C89D70">FOLIO III · TYPESCRIPT</text>
+    <rect x="394" y="30" width="16" height="16" rx="1.5" fill="none" stroke="#C89D70" stroke-width="1.6"/>
+    <rect x="399" y="35" width="6" height="6" fill="#C89D70" fill-opacity="0.35"/>
+    <text x="28" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="bold" fill="#F3EDE2">Personal_Portfolio</text>
+    <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">Modern interactive developer portfolio deployed</text>
+    <text x="28" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">on Netlify highlighting full-stack projects &amp; skills.</text>
+    <line x1="28" y1="146" x2="410" y2="146" stroke="#2C2621" stroke-width="1"/>
+    <text x="28" y="167" font-family="'Courier New', Courier, monospace" font-size="11" fill="#8E8579">TypeScript · ★ 1 · Forks 0 · akshaypatil021.netlify.app</text>
+  </g>
+
+  <!-- FOLIO IV: Anyshare-Android (Gold) -->
+  <g transform="translate(460, 214)">
+    <rect x="0" y="0" width="438" height="192" rx="12" fill="#181613" stroke="#38302A" stroke-width="1.2"/>
+    <path d="M12 0 L426 0" stroke="#D7B45B" stroke-width="2.5"/>
+    <rect x="12" y="12" width="414" height="168" rx="8" fill="none" stroke="#28231E" stroke-width="1"/>
+    <text x="28" y="42" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#D7B45B">FOLIO IV · KOTLIN</text>
+    <rect x="394" y="30" width="16" height="16" rx="1.5" fill="none" stroke="#D7B45B" stroke-width="1.6"/>
+    <rect x="399" y="35" width="6" height="6" fill="#D7B45B" fill-opacity="0.35"/>
+    <text x="28" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="bold" fill="#F3EDE2">Anyshare-Android</text>
+    <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">High-Speed Offline P2P File Sharing Android App</text>
+    <text x="28" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#C6BEB1">using Wi-Fi Direct and TCP Sockets (Android 8.0–15+).</text>
+    <line x1="28" y1="146" x2="410" y2="146" stroke="#2C2621" stroke-width="1"/>
+    <text x="28" y="167" font-family="'Courier New', Courier, monospace" font-size="11" fill="#8E8579">Kotlin · ★ 0 · Forks 0 · OSS</text>
+  </g>
+</svg>
